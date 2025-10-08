@@ -1,0 +1,156 @@
+loadstring(game:HttpGet(("https://raw.githubusercontent.com/daucobonhi/Ui-Redz-V2/refs/heads/main/UiREDzV2.lua")))()
+
+       local Window = MakeWindow({
+         Hub = {
+         Title = "TUỆ BÉO V1.00",
+         Animation = "TUEBEO.com"
+         },
+        Key = {
+        KeySystem = false,
+        Title = "Key System",
+        Description = "",
+        KeyLink = "",
+        Keys = {"1234"},
+        Notifi = {
+        Notifications = true,
+        CorrectKey = "Running the Script...",
+       Incorrectkey = "The key is incorrect",
+       CopyKeyLink = "Copied to Clipboard"
+      }
+    }
+  })
+
+       MinimizeButton({
+       Image = "http://www.roblox.com/asset/?id=104817558211784",
+       Size = {60, 60},
+       Color = Color3.fromRGB(10, 10, 10),
+       Corner = true,
+       Stroke = false,
+       StrokeColor = Color3.fromRGB(255, 0, 0)
+      })
+      
+------ Tab
+     local Tab1o = MakeTab({Name = "Script Farm"})
+     local Tab2o = MakeTab({Name = "fix lag"})
+     local Tab3o = MakeTab({Name = "pvp"})
+     local Tab4o = MakeTab({Name = "linh tinh"})
+     
+------- BUTTON
+    
+    AddButton(Tab1o, {
+     Name = "Redz Hub",
+    Callback = function()
+	  local Settings = {
+JoinTeam = "Pirates"; -- Pirates/Marines
+Translator = true; -- true/false
+}
+getgenv().BETA_VERSION = true
+loadstring(game:HttpGet("https://raw.githubusercontent.com/tlredz/Scripts/refs/heads/main/main.luau"))(Settings)
+  end
+  }) 
+  AddButton(Tab2o, {
+     Name = "fix lag v1",
+    Callback = function()
+	loadstring(game:HttpGet("https://raw.githubusercontent.com/TurboLite/Script/main/FixLag.lua"))()
+  end
+  })
+  AddButton(Tab1o, {
+     Name = "doraemon",
+    Callback = function()
+	  loadstring(game:HttpGet("https://raw.githubusercontent.com/obfmoonsec/Masterhub/refs/heads/main/obf"))()
+  end
+  }) 
+  AddButton(Tab1o, {
+     Name = "blue hud",
+    Callback = function()
+	  _G.Team = "Pirates" -- Pirates/Marines
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Dev-BlueX/BlueX-Hub/refs/heads/main/Main.lua"))()
+  end
+  }) 
+  AddButton(Tab4o, {
+     Name = "zero x HUD tự đông up v1-v4",
+ 
+    Callback = function()
+	  repeat wait() until game:IsLoaded() and game.Players.LocalPlayer
+getgenv().Team = "Marines"
+getgenv()["Black Screen"] = false
+getgenv().Config = {
+    ["Pull Lever"] = {
+        ["Weapon"] = "Melee",
+        ["Lock Race"] = nil,
+        ["Evo Race"] = true,
+        ["Get Ghoul Race"] = false,
+        ["FPS Booster"] = false
+    }
+}
+loadstring(game:HttpGet("https://api.luarmor.net/files/v3/loaders/a192a3c89814f31c32ce5a4b465fed9a.lua"))()
+  end
+  }) 
+  AddButton(Tab1o, {
+     Name = "AK Gaming v3",
+    Callback = function()
+	  getgenv().Team = "Pirates"
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Teddyseetink/AkGamingEz/refs/heads/main/AkGaming-V3"))()
+  end
+  }) 
+  AddButton(Tab1o, {
+     Name = "zero x hud v1",
+    Callback = function()
+	  getgenv().Version = "V1"
+getgenv().Team = "Marines"
+loadstring(game:HttpGet("https://raw.githubusercontent.com/TlDinhKhoi/Xeter/refs/heads/main/Main.lua"))()
+  end
+  }) 
+  AddButton(Tab1o, {
+     Name = "zero x HUD v2",
+    Callback = function()
+	  getgenv().Version = "V2"
+getgenv().Team = "Marines"
+loadstring(game:HttpGet("https://raw.githubusercontent.com/TlDinhKhoi/Xeter/refs/heads/main/Main.lua"))()
+  end
+  }) 
+  AddButton(Tab1o, {
+     Name = "zero x HUD v3",
+    Callback = function()
+	  getgenv().Version = "V3"
+getgenv().Team = "Marines"
+loadstring(game:HttpGet("https://raw.githubusercontent.com/TlDinhKhoi/Xeter/refs/heads/main/Main.lua"))()
+  end
+  }) 
+   AddButton(Tab4o, {
+     Name = "tìm sever visionx",
+    Callback = function()
+	  :loadstring(game:HttpGet("https://raw.githubusercontent.com/xSync-gg/VisionX/refs/heads/main/Server_Finder.lua"))()
+  end
+  }) 
+   AddButton(Tab1o, {
+     Name = "maru",
+    Callback = function()
+	loadstring(game:HttpGet("https://raw.githubusercontent.com/hnc-roblox/Free/refs/heads/main/MaruHubPremiumFake.HNC%20Roblox.lua"))()
+  end
+  }) 
+   AddButton(Tab1o, {
+     Name = "banana",
+    Callback = function()
+	  loadstring(game:HttpGet("https://raw.githubusercontent.com/TinhTrungHub/Tinhtrunghub/refs/heads/main/tinh%20trung.txt"))()
+  end
+  }) 
+  AddButton(Tab1o, {
+     Name = "azure v3",
+    Callback = function()
+	loadstring(game:HttpGet("https://api.luarmor.net/files/v3/loaders/85e904ae1ff30824c1aa007fc7324f8f.lua"))()
+  end
+  }) 
+  AddButton(Tab3o, {
+     Name = "aim boss",
+    Callback = function()
+	local Settings = {
+JoinTeam = "Pirates"; -- Pirates/Marines
+Translator = true; -- true/false
+}
+getgenv().BETA_VERSION = true
+loadstring(game:HttpGet("https://raw.githubusercontent.com/tlredz/Scripts/refs/heads/main/main.luau"))(Settings)
+  end
+  }) 
+
+  
